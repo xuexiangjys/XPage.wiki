@@ -4,7 +4,7 @@
 
 ### Demo演示
 
-![](./art/1.gif)
+![xpage.gif](https://img.rruu.net/image/5f7d926d8f059)
 
 ### Demo下载
 
@@ -15,4 +15,4 @@
 
 [download-svg]: https://img.shields.io/badge/downloads-1M-blue.svg
 [download-url]: https://github.com/xuexiangjys/XPage/blob/master/apk/xpage_demo.apk?raw=true
-[download-img]: ./art/download.png
+[download-img]: https://img.rruu.net/image/5f7d92e8c1943
